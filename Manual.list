@@ -5,8 +5,9 @@ DOMAIN-SUFFIX,us.ovhcloud.com
 #hostdzire
 DOMAIN-SUFFIX,lw.itongmu.com
 DOMAIN-SUFFIX,pve.itongmu.com
-#bandwagon
-DOMAIN-SUFFIX,usxui.itongmu.com
+#xianlu
+DOMAIN-SUFFIX,sparton.itongmu.com
+DOMAIN-SUFFIX,vmiss.itongmu.com
 #ccs
 DOMAIN-SUFFIX,ccs.itongmu.com
 DOMAIN-SUFFIX,vaultccs.itongmu.com
@@ -22,9 +23,6 @@ DOMAIN-SUFFIX,vault.itongmu.com
 DOMAIN-SUFFIX,filebot.itongmu.com
 DOMAIN-SUFFIX,alist.itongmu.com
 DOMAIN-SUFFIX,tz.itongmu.com
-#liteserver
-DOMAIN-SUFFIX,ls.qyly.de
-DOMAIN-SUFFIX,hostloc.com
 DOMAIN-SUFFIX,back-ups.me
 DOMAIN-SUFFIX,amazon.co.uk
 DOMAIN-SUFFIX,amazon.co.jp
